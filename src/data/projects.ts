@@ -63,7 +63,7 @@ export const projectsData: Project[] = [
     description: 'Carverse is a full-stack automotive listing site where users can create vehicle listings with photos, specs, and price details. Buyers can search listings using brand, price, year, and location filters.',
     tags: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB', 'Cloudinary', 'JWT'],
     githubUrl: 'https://github.com/mashroofmashru/Carverse',
-    // liveUrl: 'https://github.com/mashroofmashru/Carverse',
+    liveUrl: 'https://carverse-plum.vercel.app/',
     architectureHighlights: [
       'Cloudinary API integration for offloading image storage and CDN delivery.',
       'MongoDB database indexing on brand, price, and year for search filtering.',
